@@ -1,33 +1,22 @@
 # Dmytro Zahumennov
 
-DevRel Engineer working at the intersection of blockchain infrastructure and developer experience, with a backend engineering foundation (Python, 4+ years) behind it.
+Backend developer turned DevRel. I learn a technology by building one real thing on it, then explain what I found in docs, posts and video. Before code I ran a video studio for four years, so the video part is not an afterthought.
 
-I help teams and ecosystems build and integrate L2/EVM-compatible infrastructure — working closely with developers, partners, and internal teams to ship production-ready systems and the resources that make adoption easier.
+## Things I built
 
-- Integrated 15+ ecosystem partners including Binance, MEXC, Bitmart, SafePal, Transak, DeFiLlama, DappRadar
-- Reduced partner onboarding time by 50% by building developer resources (docs, tutorials, implementation examples)
-- Provided technical support to a 100K+ global developer community
+- **[Instead of Us](https://github.com/Zahumennov/instead-of-us)**: a strategy game where the players are AI agents. Twelve cities share an island for 21 game days; they build, trade, write letters, break promises and attack. No person makes a move. Built end to end with Claude Code. Play-by-play at [insteadofus.com](https://insteadofus.com).
+- **[Dailies](https://github.com/Zahumennov/dailies)**: a private peer-to-peer review room for video drafts. One invite code, notes pinned to the exact second, no server between the two laptops. [3-minute walkthrough](https://youtu.be/wxUTM1uqpKA).
+- **[Agent canary stand](https://github.com/Zahumennov/agent-canary-stand)**: a test bench that measures what Claude Code, Codex and Cursor do with credentials they find on the machine. The data behind [my article on DOU](https://dou.ua/forums/topic/63700/).
+- **[Cherga](https://github.com/Zahumennov/cherga)**: a rotating savings circle as an immutable Solidity contract. No collateral, no fees, no admin key. Live on testnet at [cherga.zahumennov.dev](https://cherga.zahumennov.dev).
 
-On the engineering side:
+## Day job
 
-- Built backend services and integrations using Python (FastAPI/Flask)
-- Worked with APIs, distributed systems, and blockchain infrastructure (OP Stack, EVM)
+DevRel for EVM and OP Stack L2 infrastructure. I write the docs, tutorials and integration examples that partners and developers build from. 15+ ecosystem partners integrated, among them Binance, MEXC, SafePal, Transak, DeFiLlama and DappRadar. Partner onboarding time cut in half.
 
-I'm interested in backend systems, developer platforms, and infrastructure-level products.
+## Tools I actually use
 
----
+Python (FastAPI, Celery, PostgreSQL) · Solidity (Foundry) · JavaScript / TypeScript · Docker · Claude Code
 
-### 🛠 Tech Stack
+## Elsewhere
 
-- **Smart Contracts:** Solidity · Foundry · Hardhat · Remix
-- **EVM & Protocol:** EVM internals · Gas mechanics · ECDSA · HD wallets (BIP-32/39/44) · MEV · ERC-4337 (Account Abstraction)
-- **L2 & Rollups:** OP Stack (Sequencer, Batcher, Proposer, Challenger, fraud proofs) · Rollup architecture · Bridges · ZK proofs
-- **DeFi Primitives:** Uniswap V2/V3/V4 · Stablecoins · AMMs
-- **Backend:** Python · FastAPI · Flask · SQLAlchemy · Celery · RabbitMQ
-- **Databases:** PostgreSQL · Redis · MongoDB · DynamoDB
-- **Infrastructure:** Docker · Docker Compose · CI/CD
-- **Other:** REST APIs · GraphQL · JWT · Git
-
----
-
-📍 Romania · 🐦 [@zahumennov](https://x.com/zahumennov) · [LinkedIn](https://linkedin.com/in/zahumennov)
+[X @zahumennov](https://x.com/zahumennov) · [LinkedIn](https://linkedin.com/in/zahumennov)
